@@ -50,19 +50,19 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Chloé M.",          handle: "@lil_foodie",          testimonial: "Impossible d'en manger juste un ! Incroyable.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg",          imageAlt: "User provided image"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=1",          imageAlt: "User provided image"},
         {
           name: "Thomas L.",          handle: "@mtl_eats",          testimonial: "Le meilleur tiramisu de Montréal sans hésiter.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg",          imageAlt: "User provided image"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=1",          imageAlt: "User provided image"},
         {
           name: "Sophie B.",          handle: "@mtl_gourmand",          testimonial: "Service rapide et goût authentique.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png",          imageAlt: "User provided image"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png?_wi=1",          imageAlt: "User provided image"},
         {
           name: "Alex R.",          handle: "@mtl_dessert",          testimonial: "Une découverte incroyable cette semaine.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2",          imageAlt: "User provided image"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2&_wi=1",          imageAlt: "User provided image"},
         {
           name: "Marie K.",          handle: "@mtl_foodlife",          testimonial: "Le format parfait pour une soirée réussie.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51",          imageAlt: "User provided image"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51&_wi=1",          imageAlt: "User provided image"},
       ]}
       buttons={[
         {
@@ -70,7 +70,7 @@ export default function LandingPage() {
         {
           text: "Voir les saveurs",          href: "#products"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=2"
       imageAlt="Oreo Tiramisu"
       mediaAnimation="slide-up"
       avatars={[
@@ -119,19 +119,19 @@ export default function LandingPage() {
       features={[
         {
           title: "Ingrédients frais",          description: "Sélectionnés pour leur qualité supérieure.",          phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg"},
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=2"},
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2"}
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2&_wi=2"}
         },
         {
           title: "Préparation artisanale",          description: "Fait maison avec passion quotidiennement.",          phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51"},
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51&_wi=2"},
           phoneTwo: {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=zdch63"}
         },
         {
           title: "Stock ultra-limité",          description: "Pour garantir une fraîcheur absolue.",          phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx"},
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx&_wi=1"},
           phoneTwo: {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=v8me58"}
         },
@@ -150,7 +150,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         {
-          id: "p1",          name: "Oreo (Best Seller)",          price: "12$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg"},
+          id: "p1",          name: "Oreo (Best Seller)",          price: "12$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=3"},
         {
           id: "p2",          name: "Bueno",          price: "12$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=3rte8w"},
         {
@@ -158,9 +158,9 @@ export default function LandingPage() {
         {
           id: "p4",          name: "Café",          price: "12$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=8y726h"},
         {
-          id: "p5",          name: "Mini Format",          price: "5$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg"},
+          id: "p5",          name: "Mini Format",          price: "5$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=3"},
         {
-          id: "p6",          name: "Mix Découverte",          price: "12$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png"},
+          id: "p6",          name: "Mix Découverte",          price: "12$",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png?_wi=2"},
       ]}
       title="Nos saveurs gourmandes"
       description="Craquez pour nos formats irrésistibles."
@@ -174,7 +174,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",          name: "Sarah",          role: "Foodie",          testimonial: "Incroyable texture !",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx"},
+          id: "t1",          name: "Sarah",          role: "Foodie",          testimonial: "Incroyable texture !",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx&_wi=2"},
         {
           id: "t2",          name: "Marc",          role: "Fan",          testimonial: "Le meilleur que j'ai goûté.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qplsgr"},
         {
@@ -214,7 +214,7 @@ export default function LandingPage() {
       tag="Urgence"
       title="Réserve le tien maintenant"
       description="Quantités limitées chaque jour. Précommandes ouvertes."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=4"
       mediaAnimation="slide-up"
       buttonText="Commander en DM"
     />
