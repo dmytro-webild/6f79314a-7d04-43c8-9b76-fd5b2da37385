@@ -60,7 +60,7 @@ export default function LandingPage() {
           handle: "@lil_foodie",
           testimonial: "Impossible d'en manger juste un ! Incroyable.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=1",
           imageAlt: "User provided image",
         },
         {
@@ -68,7 +68,7 @@ export default function LandingPage() {
           handle: "@mtl_eats",
           testimonial: "Le meilleur tiramisu de Montréal sans hésiter.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=1",
           imageAlt: "User provided image",
         },
         {
@@ -76,7 +76,7 @@ export default function LandingPage() {
           handle: "@mtl_gourmand",
           testimonial: "Service rapide et goût authentique.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png?_wi=1",
           imageAlt: "User provided image",
         },
         {
@@ -84,7 +84,7 @@ export default function LandingPage() {
           handle: "@mtl_dessert",
           testimonial: "Une découverte incroyable cette semaine.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2&_wi=1",
           imageAlt: "User provided image",
         },
         {
@@ -92,7 +92,7 @@ export default function LandingPage() {
           handle: "@mtl_foodlife",
           testimonial: "Le format parfait pour une soirée réussie.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51&_wi=1",
           imageAlt: "User provided image",
         },
       ]}
@@ -106,7 +106,7 @@ export default function LandingPage() {
           href: "#products",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=2"
       imageAlt="Oreo Tiramisu"
       mediaAnimation="slide-up"
       avatars={[
@@ -179,36 +179,36 @@ export default function LandingPage() {
           title: "Ingrédients frais",
           description: "Sélectionnés pour leur qualité supérieure.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=2",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=f9rok2&_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=3",
           imageAlt: "User provided image",
         },
         {
           title: "Préparation artisanale",
           description: "Fait maison avec passion quotidiennement.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wf1y51&_wi=2",
           },
           phoneTwo: {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=zdch63",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png?_wi=2",
           imageAlt: "User provided image",
         },
         {
           title: "Stock ultra-limité",
           description: "Pour garantir une fraîcheur absolue.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx&_wi=1",
           },
           phoneTwo: {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=v8me58",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qplsgr",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qplsgr&_wi=1",
           imageAlt: "User provided image",
         },
       ]}
@@ -229,7 +229,7 @@ export default function LandingPage() {
           id: "p1",
           name: "Oreo (Best Seller)",
           price: "12$",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-rtp6mh6e.jpg?_wi=4",
         },
         {
           id: "p2",
@@ -253,13 +253,13 @@ export default function LandingPage() {
           id: "p5",
           name: "Mini Format",
           price: "5$",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=3",
         },
         {
           id: "p6",
           name: "Mix Découverte",
           price: "12$",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-k319rc6i.png?_wi=3",
         },
       ]}
       title="Nos saveurs gourmandes"
@@ -278,14 +278,14 @@ export default function LandingPage() {
           name: "Sarah",
           role: "Foodie",
           testimonial: "Incroyable texture !",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1xe8fx&_wi=2",
         },
         {
           id: "t2",
           name: "Marc",
           role: "Fan",
           testimonial: "Le meilleur que j'ai goûté.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qplsgr",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qplsgr&_wi=2",
         },
         {
           id: "t3",
@@ -349,7 +349,7 @@ export default function LandingPage() {
       tag="Urgence"
       title="Réserve le tien maintenant"
       description="Quantités limitées chaque jour. Précommandes ouvertes."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DrNO68unOcPE4zDXCxCDho5wJ8/uploaded-1779036211931-dg9nj51h.jpg?_wi=4"
       mediaAnimation="slide-up"
       buttonText="Commander en DM"
     />
